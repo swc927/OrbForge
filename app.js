@@ -532,7 +532,7 @@ function boot(){
 
   // Space to forge
   document.addEventListener("keydown", e => {
-    if(e.code === "Space"){
+    if(e.code === "Space" && !e.repeat && !e.target.closest?.("button, input, select, textarea, a, [contenteditable]")){
       const rect = document.getElementById("forge-btn").getBoundingClientRect();
       const ev = { clientX: rect.left + rect.width/2, clientY: rect.top + rect.height/2 };
       handleForgeClick(ev);

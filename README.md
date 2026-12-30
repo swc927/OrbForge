@@ -15,3 +15,7 @@ Open `index.html` in a browser.
 
 ## Notes
 No external libraries are required. Designed with a glow look and a gradient background.
+
+## Tool update
+
+Keep keyboard controls usable by ignoring held Space and focused buttons in the forge shortcut.
